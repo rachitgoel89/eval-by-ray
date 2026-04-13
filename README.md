@@ -9,8 +9,8 @@
 
 ## What This Repo Is
 
-Every issue of `eval()` ships a working code artifact. This repo is that code — 
-one directory per issue, growing across 4 seasons from simple eval scripts 
+Every issue of `eval()` ships a working code artifact. This repo is that code —
+one directory per issue, growing across 4 seasons from simple eval scripts
 to full enterprise eval platforms.
 
 Follow along, attempt the challenges, level up.
@@ -30,7 +30,7 @@ Follow along, attempt the challenges, level up.
 
 ## Community Leaderboard
 
-Completed a challenge? [Submit via GitHub Issue](../../issues/new?template=challenge-submission.md) 
+Completed a challenge? [Submit via GitHub Issue](../../issues/new?template=challenge-submission.md)
 and get added to the leaderboard.
 
 → [View Leaderboard](leaderboard/README.md)

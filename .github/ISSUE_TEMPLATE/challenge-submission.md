@@ -8,10 +8,10 @@ assignees: ''
 
 ## Challenge Details
 
-**Issue #:** 
+**Issue #:**
 **Tier attempted:** (1 / 2 / 3)
-**Your GitHub handle:** 
-**Solution repo/branch link:** 
+**Your GitHub handle:**
+**Solution repo/branch link:**
 
 ## What You Built
 
